@@ -156,6 +156,8 @@ a { color: var(--accent); }
   align-items: start;
 }
 
+.about-text { max-width: 56rem; }
+
 .note {
   font-size: 0.9rem;
   color: var(--muted);
