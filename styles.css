@@ -126,6 +126,23 @@ a { color: var(--accent); }
 .hero-text { max-width: 34rem; font-size: 1.15rem; }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 0.8rem; margin-top: 1.4rem; }
 
+.hero-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2.5rem;
+  margin-top: 2.2rem;
+  padding-top: 1.4rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.35);
+}
+.hero-stat strong { display: block; color: var(--white); font-size: 1.05rem; font-weight: 600; }
+.hero-stat span { font-size: 0.72rem; letter-spacing: 0.14em; text-transform: uppercase; color: #e8d9c2; }
+
+/* Dark About section */
+.about-dark { background: var(--ink); }
+.about-dark h2 { color: var(--white); }
+.about-dark p { color: #e8e2d8; }
+.about-dark .eyebrow { color: #e8d9c2; }
+
 /* Sections */
 .section { padding: 4.5rem 0; }
 .section-warm { background: var(--warm); }
