@@ -84,6 +84,7 @@ a { color: var(--accent); }
   text-decoration: none;
 }
 .brand span { color: var(--accent); font-size: 0.85em; }
+.brand .logo { display: block; height: 3.2rem; width: auto; }
 
 .site-nav { display: flex; gap: 1.6rem; }
 .site-nav a {
